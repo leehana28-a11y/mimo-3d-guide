@@ -136,7 +136,8 @@
     <h1>미모백서 3D 피부과학 핵심 도해</h1>
     <div class="sub">원본 고화질 3D 도해 카드 · 무료 열람 및 저장</div>
     <div class="tabs">
-      <button class="tab-btn active" data-tab="lip">입술 3D (5장)</button>
+      <button class="tab-btn active" data-tab="scalp">두피·SMP 3D (5장)</button>
+      <button class="tab-btn" data-tab="lip">입술 3D (5장)</button>
       <button class="tab-btn" data-tab="brow">잔흔·눈썹 3D (4장)</button>
       <button class="tab-btn" data-tab="wax">왁싱 3D (5장)</button>
       <button class="tab-btn" data-tab="pore">모공 3D (4장)</button>
@@ -148,7 +149,8 @@
   </div>
 
   <main>
-    <section id="sec-lip" class="section active"></section>
+    <section id="sec-scalp" class="section active"></section>
+    <section id="sec-lip" class="section"></section>
     <section id="sec-brow" class="section"></section>
     <section id="sec-wax" class="section"></section>
     <section id="sec-pore" class="section"></section>
@@ -160,6 +162,13 @@
 
   <script>
     const DATA = {
+      scalp: [
+        { file: "cards/scalp/01.jpg", title: "두피·SMP 3D 01 · 아이라인·입술·눈썹·두피 피부 구조 완전 비교" },
+        { file: "cards/scalp/02.jpg", title: "두피·SMP 3D 02 · 두피문신이 곰팡이처럼 시퍼렇게 번지는 이유" },
+        { file: "cards/scalp/03.jpg", title: "두피·SMP 3D 03 · 곰팡이 얼룩 막는 유두진피 안전층 공식" },
+        { file: "cards/scalp/04.jpg", title: "두피·SMP 3D 04 · 승모근→목뒷골→두피 연쇄 뭉침 근막 사슬" },
+        { file: "cards/scalp/05.jpg", title: "두피·SMP 3D 05 · 스위치→두피→승모근 가장 빠른 3분 이완 순서" }
+      ],
       lip: [
         { file: "cards/lip/01.jpg", title: "입술 3D 도해 01 · 각질층 & 색소 안착 구조" },
         { file: "cards/lip/02.jpg", title: "입술 3D 도해 02 · 과압력 & 조기 탈락 원인" },
